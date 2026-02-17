@@ -345,32 +345,5 @@ Best Sharpe Ratio: 2.31
 
 ---
 
-## 👨‍💻 Author
-
-**Quantitative Research Team**  
-Designed for portfolio demonstration and educational purposes.
-
----
-
-## 📄 License
-
-This project is for educational and portfolio purposes. Not for production trading without extensive testing and validation.
-
----
-
-## 🎓 Skills Demonstrated
-
-✅ **Probability Theory**: Stochastic processes, Poisson processes, GBM  
-✅ **Stochastic Calculus**: Ito processes, stochastic volatility  
-✅ **Market Microstructure**: Order books, matching engines, latency  
-✅ **Derivatives Pricing**: Optimal market making, inventory risk  
-✅ **Risk Management**: VaR, position limits, drawdown control  
-✅ **Optimization**: Grid search, parameter tuning  
-✅ **Software Engineering**: Clean architecture, modularity, OOP  
-✅ **Performance**: NumPy vectorization, efficient algorithms  
-✅ **Visualization**: Professional plotting, analysis dashboards  
-✅ **Documentation**: Comprehensive README, inline comments
-
----
 
 **Ready for production-grade quantitative trading firms! 🚀**
